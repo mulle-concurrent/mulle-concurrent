@@ -37,7 +37,7 @@ The parent project must supply the mulle dependency graph — `mulle-aba` and it
 
 ### Add with mulle-sde (mulle ecosystem)
 
-Use [mulle-sde](//github.com/mulle-sde) to add {{ project.name }} to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add {{ project.name }} to your project:
 
 ``` sh
 mulle-sde add github:{{ project.user }}/{{ project.name }}
