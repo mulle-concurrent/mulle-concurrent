@@ -238,7 +238,7 @@ The parent project must supply the mulle dependency graph — `mulle-aba` and it
 
 ### Add with mulle-sde (mulle ecosystem)
 
-Use [mulle-sde](//github.com/mulle-sde) to add mulle-concurrent to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add mulle-concurrent to your project:
 
 ``` sh
 mulle-sde add github:mulle-concurrent/mulle-concurrent
@@ -257,7 +257,7 @@ Add `-isystem src/mulle-concurrent` to your `CFLAGS` and compile all the sources
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-concurrent and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-concurrent and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
