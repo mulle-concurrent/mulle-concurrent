@@ -1,7 +1,8 @@
 ### 4.1.2
 
-* improved tests for all data structures
-* forgot to declare pointerset to be experimental as well (not in use yet)
+
+
+* Point mulle-sde references in the README to https://mulle-sde.github.io/
 
 ### 4.1.1
 
