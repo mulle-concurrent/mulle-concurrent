@@ -1020,9 +1020,9 @@ static inline size_t   _mulle_concurrent_pow2roundup( size_t v);
 Umbrella header including all: `mulle-concurrent-types.h`, `mulle-concurrent-hashmap.h`, `mulle-concurrent-hashtable.h`, `mulle-concurrent-math.h`, `mulle-concurrent-pointerarray.h`, `mulle-concurrent-pointerset.h`, plus the generated version check.
 
 ```c
-#define MULLE__CONCURRENT_VERSION  ((4UL << 20) | (1 << 8) | 0)
+#define MULLE__CONCURRENT_VERSION  ((4UL << 20) | (1 << 8) | 3)
 ```
-Encoded version: (major << 20) | (minor << 8) | revision — currently 4.1.0.
+Encoded version: (major << 20) | (minor << 8) | revision — currently 4.1.3.
 
 ## 4. Performance Characteristics
 
